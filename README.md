@@ -9,7 +9,7 @@ Everyday developer tasks in one command: scaffold a project, check an env file, 
 
 ![zt doctor on a machine with Node 22.23.4, npm 10.9.9, git 2.43.0, and Python 3.12.3. Docker is not installed.](docs/images/doctor.png)
 
-`zt` is the developer CLI from Zarachtech. The binary is `zt`. The npm package is `@zarachtech/zt`. It needs Node.js 18 or newer and has one runtime dependency, [Commander](https://github.com/tj/commander.js).
+`zt` is the developer CLI from Zarachtech. The binary is `zt`. The npm package is `@zarachtech/zt`. It needs Node.js 18 or newer and has one runtime dependency, [Commander](https://github.com/tj/commander.js). See the [Command manual](docs/manual.html).
 
 ## Features
 
